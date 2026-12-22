@@ -16,5 +16,5 @@ The classification achieved an overall accuracy of 60.32% with a Kappa coefficie
 2. `scripts/ruo_chisongeli_rf_classification.js` contains the Google Earth Engine script used to filter Sentinel 2 imagery, train the Random Forest model, and run the accuracy assessment.
 
 ## Author
-Takondwa Mark Zachariah  
+Mark Zachariah  
 BSc Geographic Information Systems, Malawi University of Science and Technology (MUST)
